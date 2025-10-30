@@ -1,0 +1,14 @@
+{
+  "name": "isp-management",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix apps/server\" \"npm start --prefix apps/client\"",
+    "build": "turbo run build",
+    "clean": "rm -rf node_modules apps/**/node_modules"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "concurrently": "^9.0.0"
+  }
+}

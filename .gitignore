@@ -1,0 +1,15 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# Environment
+.env
+**/.env
+
+# Build outputs
+apps/client/build
+apps/server/dist
+*.log
+
+# System
+.DS_Store
